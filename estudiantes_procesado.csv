@@ -1,0 +1,501 @@
+Estudiante_ID,Nota_Matemáticas,Nota_Lenguaje,Nota_Ciencias,Edad,Genero,Comuna,Promedio,Rango_edad
+1,38.08,70.12,19.33,17,Femenino,Hualpén,42.51,Mayor de 15
+2,95.12,54.07,54.65,7,Masculino,Coronel,67.94666666666667,Menor de 15
+3,73.47,31.64,87.42,11,Femenino,Chiguayante,64.17666666666666,Menor de 15
+4,60.27,81.57,73.49,7,Femenino,Chiguayante,71.77666666666666,Menor de 15
+5,16.45,68.79,80.85,7,Femenino,Concepción,55.36333333333334,Menor de 15
+6,16.44,17.1,66.22,7,Masculino,San Pedro de la Paz,33.25333333333334,Menor de 15
+7,6.75,91.18,69.54,16,Femenino,Coronel,55.823333333333345,Mayor de 15
+8,86.75,82.43,85.07,8,Masculino,Talcahuano,84.75,Menor de 15
+9,60.51,95.03,25.72,7,Femenino,Concepción,60.419999999999995,Menor de 15
+10,71.1,72.85,49.45,9,Masculino,Coronel,64.46666666666665,Menor de 15
+11,3.04,61.73,22.9,14,Masculino,Coronel,29.22333333333333,Menor de 15
+12,97.02,42.41,98.78,11,Femenino,Concepción,79.40333333333334,Menor de 15
+13,83.41,93.34,94.46,6,Femenino,Chiguayante,90.40333333333332,Menor de 15
+14,22.02,86.74,4.9,13,Masculino,Coronel,37.88666666666666,Menor de 15
+15,19.0,5.48,70.85,17,Femenino,Chiguayante,31.776666666666667,Mayor de 15
+16,19.16,3.61,92.6,12,Masculino,Concepción,38.45666666666666,Menor de 15
+17,31.12,38.27,18.88,15,Masculino,Chiguayante,29.423333333333332,Menor de 15
+18,52.95,81.24,57.23,8,Masculino,Hualpén,63.806666666666665,Menor de 15
+19,43.76,98.74,91.63,6,Masculino,Talcahuano,78.04333333333334,Menor de 15
+20,29.83,15.89,4.36,10,Masculino,Coronel,16.69333333333333,Menor de 15
+21,61.57,59.82,70.04,9,Femenino,San Pedro de la Paz,63.81,Menor de 15
+22,14.81,38.71,30.44,15,Masculino,Talcahuano,27.986666666666668,Menor de 15
+23,29.92,97.02,92.52,13,Masculino,Chiguayante,73.15333333333332,Menor de 15
+24,37.27,84.37,97.13,6,Femenino,Coronel,72.92333333333333,Menor de 15
+25,46.15,83.99,94.48,15,Masculino,Chiguayante,74.87333333333333,Menor de 15
+26,78.73,47.4,47.95,6,Femenino,Hualpén,58.026666666666664,Menor de 15
+27,20.77,42.07,86.34,17,Femenino,Concepción,49.72666666666667,Mayor de 15
+28,51.91,28.07,84.61,9,Femenino,Coronel,54.86333333333332,Menor de 15
+29,59.65,6.58,32.59,13,Masculino,Hualpén,32.940000000000005,Menor de 15
+30,5.6,86.61,83.06,10,Masculino,Hualpén,58.423333333333325,Menor de 15
+31,61.15,81.48,4.66,7,Masculino,Coronel,49.096666666666664,Menor de 15
+32,17.88,99.97,60.03,11,Femenino,Chiguayante,59.29333333333333,Menor de 15
+33,7.44,99.67,23.77,10,Masculino,San Pedro de la Paz,43.626666666666665,Menor de 15
+34,94.94,55.99,12.94,7,Femenino,Hualpén,54.623333333333335,Menor de 15
+35,96.6,77.13,8.62,16,Masculino,Talcahuano,60.78333333333333,Mayor de 15
+36,81.03,94.53,69.93,16,Femenino,Hualpén,81.83,Mayor de 15
+37,31.16,85.12,34.65,16,Masculino,San Pedro de la Paz,50.31,Mayor de 15
+38,10.67,25.49,72.75,8,Masculino,Chiguayante,36.303333333333335,Menor de 15
+39,68.74,45.6,7.47,14,Masculino,Chiguayante,40.60333333333333,Menor de 15
+40,44.58,13.79,32.21,12,Femenino,Talcahuano,30.19333333333333,Menor de 15
+41,13.08,95.45,54.41,12,Femenino,Hualpén,54.31333333333333,Menor de 15
+42,50.02,61.01,79.28,16,Masculino,Chiguayante,63.43666666666667,Mayor de 15
+43,4.4,23.64,32.56,11,Masculino,San Pedro de la Paz,20.2,Menor de 15
+44,91.02,67.5,62.96,13,Femenino,Coronel,73.82666666666667,Menor de 15
+45,26.62,62.19,88.71,9,Femenino,Concepción,59.173333333333325,Menor de 15
+46,66.59,36.46,61.97,13,Femenino,Concepción,55.00666666666667,Menor de 15
+47,31.86,12.24,24.06,9,Masculino,Concepción,22.72,Menor de 15
+48,52.49,67.49,3.42,13,Femenino,Hualpén,41.13333333333333,Menor de 15
+49,55.12,52.51,87.14,14,Masculino,Talcahuano,64.92333333333333,Menor de 15
+50,19.3,77.46,3.11,8,Femenino,Chiguayante,33.29,Menor de 15
+51,96.99,52.5,87.6,8,Masculino,Coronel,79.03,Menor de 15
+52,77.74,85.37,53.36,16,Femenino,San Pedro de la Paz,72.15666666666668,Mayor de 15
+53,94.01,55.64,93.97,7,Femenino,Coronel,81.20666666666666,Menor de 15
+54,89.59,56.53,80.08,15,Femenino,San Pedro de la Paz,75.39999999999999,Menor de 15
+55,60.19,87.79,99.8,8,Femenino,Hualpén,82.59333333333335,Menor de 15
+56,92.27,40.94,35.72,8,Femenino,Concepción,56.309999999999995,Menor de 15
+57,9.76,14.27,76.95,10,Masculino,Hualpén,33.660000000000004,Menor de 15
+58,20.4,3.85,40.79,10,Femenino,Talcahuano,21.679999999999996,Menor de 15
+59,5.48,75.76,48.51,7,Femenino,Talcahuano,43.25,Menor de 15
+60,33.21,62.41,63.12,17,Femenino,San Pedro de la Paz,52.913333333333334,Mayor de 15
+61,39.48,70.7,87.49,15,Masculino,Chiguayante,65.89,Menor de 15
+62,27.86,22.08,98.42,11,Femenino,Chiguayante,49.45333333333334,Menor de 15
+63,83.05,14.5,77.06,10,Masculino,San Pedro de la Paz,58.20333333333334,Menor de 15
+64,36.32,2.44,42.36,11,Femenino,Talcahuano,27.040000000000003,Menor de 15
+65,28.81,35.71,42.71,6,Femenino,Talcahuano,35.74333333333333,Menor de 15
+66,54.73,59.4,74.02,10,Masculino,Talcahuano,62.71666666666666,Menor de 15
+67,14.95,39.83,24.64,14,Femenino,Hualpén,26.473333333333333,Menor de 15
+68,80.42,44.31,11.94,17,Masculino,Talcahuano,45.55666666666667,Mayor de 15
+69,8.38,90.51,36.11,15,Masculino,Coronel,45.0,Menor de 15
+70,98.7,35.48,29.44,7,Femenino,Concepción,54.54,Menor de 15
+71,77.45,51.88,30.33,6,Masculino,Talcahuano,53.220000000000006,Menor de 15
+72,20.67,78.58,24.13,15,Femenino,San Pedro de la Paz,41.126666666666665,Menor de 15
+73,1.55,40.26,5.17,16,Femenino,Concepción,15.659999999999998,Mayor de 15
+74,81.73,62.59,2.77,14,Masculino,Hualpén,49.03,Menor de 15
+75,70.98,86.37,98.78,15,Masculino,San Pedro de la Paz,85.37666666666667,Menor de 15
+76,73.17,95.0,43.35,14,Masculino,Concepción,70.50666666666667,Menor de 15
+77,77.36,15.56,39.05,14,Masculino,San Pedro de la Paz,43.99,Menor de 15
+78,8.33,92.73,68.29,11,Femenino,Hualpén,56.45000000000001,Menor de 15
+79,36.49,49.72,22.61,13,Femenino,Coronel,36.27333333333333,Menor de 15
+80,12.47,26.57,95.05,16,Masculino,Hualpén,44.696666666666665,Mayor de 15
+81,86.45,46.45,78.85,6,Femenino,Hualpén,70.58333333333333,Menor de 15
+82,62.71,98.02,9.85,15,Femenino,San Pedro de la Paz,56.85999999999999,Menor de 15
+83,33.76,49.77,42.34,9,Femenino,Chiguayante,41.95666666666667,Menor de 15
+84,7.29,33.55,88.03,6,Femenino,Talcahuano,42.95666666666667,Menor de 15
+85,31.79,63.71,94.53,13,Masculino,Talcahuano,63.343333333333334,Menor de 15
+86,33.19,24.77,47.27,6,Masculino,Coronel,35.07666666666666,Menor de 15
+87,73.23,8.51,61.73,8,Femenino,Coronel,47.82333333333333,Menor de 15
+88,64.12,13.76,17.54,9,Masculino,Talcahuano,31.806666666666672,Menor de 15
+89,88.83,13.68,99.13,13,Masculino,Chiguayante,67.21333333333332,Menor de 15
+90,47.75,16.04,23.94,11,Masculino,Talcahuano,29.243333333333336,Menor de 15
+91,12.84,14.74,94.33,15,Femenino,Chiguayante,40.63666666666666,Menor de 15
+92,71.61,64.45,65.32,17,Femenino,Coronel,67.12666666666667,Mayor de 15
+93,76.32,19.01,61.17,12,Femenino,Concepción,52.166666666666664,Menor de 15
+94,56.57,35.22,51.76,13,Masculino,San Pedro de la Paz,47.849999999999994,Menor de 15
+95,77.33,89.78,23.84,7,Femenino,Coronel,63.650000000000006,Menor de 15
+96,49.89,47.92,18.48,15,Femenino,Coronel,38.763333333333335,Menor de 15
+97,52.75,67.09,22.83,16,Masculino,Hualpén,47.55666666666667,Mayor de 15
+98,43.33,18.06,19.46,13,Femenino,Hualpén,26.95,Menor de 15
+99,3.52,20.04,78.18,8,Femenino,Hualpén,33.913333333333334,Menor de 15
+100,11.68,5.05,35.66,12,Masculino,San Pedro de la Paz,17.463333333333335,Menor de 15
+101,4.11,17.72,6.73,8,Masculino,Hualpén,9.52,Menor de 15
+102,64.0,28.58,96.94,12,Masculino,Chiguayante,63.173333333333325,Menor de 15
+103,32.12,18.52,88.49,16,Femenino,Talcahuano,46.376666666666665,Mayor de 15
+104,51.35,9.78,92.85,17,Femenino,Concepción,51.32666666666666,Mayor de 15
+105,90.85,12.94,99.5,7,Femenino,Coronel,67.76333333333334,Menor de 15
+106,25.68,46.62,18.22,15,Masculino,Chiguayante,30.173333333333332,Menor de 15
+107,41.63,21.43,40.23,11,Masculino,Concepción,34.43,Menor de 15
+108,75.8,37.06,76.07,8,Femenino,Chiguayante,62.97666666666667,Menor de 15
+109,23.65,50.84,69.91,8,Femenino,Chiguayante,48.13333333333333,Menor de 15
+110,8.62,69.35,16.24,14,Masculino,Coronel,31.403333333333332,Menor de 15
+111,29.69,4.89,81.77,12,Masculino,Talcahuano,38.78333333333333,Menor de 15
+112,16.96,80.14,23.22,10,Masculino,Hualpén,40.10666666666666,Menor de 15
+113,93.04,63.16,23.16,17,Masculino,San Pedro de la Paz,59.78666666666666,Mayor de 15
+114,81.0,9.09,54.16,15,Femenino,Talcahuano,48.083333333333336,Menor de 15
+115,63.71,87.48,59.7,12,Masculino,San Pedro de la Paz,70.29666666666667,Menor de 15
+116,87.27,92.17,58.43,14,Femenino,Coronel,79.29,Menor de 15
+117,80.56,7.05,10.06,6,Femenino,Coronel,32.556666666666665,Menor de 15
+118,19.47,28.41,87.87,12,Femenino,Coronel,45.25,Menor de 15
+119,89.36,80.81,27.29,11,Masculino,Concepción,65.82000000000001,Menor de 15
+120,54.39,75.08,13.82,15,Masculino,San Pedro de la Paz,47.76333333333333,Menor de 15
+121,80.94,19.27,88.99,17,Masculino,Talcahuano,63.06666666666666,Mayor de 15
+122,89.71,21.73,95.61,14,Masculino,Talcahuano,69.01666666666667,Menor de 15
+123,32.48,37.68,86.35,6,Femenino,Chiguayante,52.169999999999995,Menor de 15
+124,11.9,48.97,81.14,9,Masculino,Chiguayante,47.336666666666666,Menor de 15
+125,23.57,62.21,65.87,14,Masculino,Chiguayante,50.550000000000004,Menor de 15
+126,43.28,37.52,55.53,9,Femenino,Coronel,45.443333333333335,Menor de 15
+127,81.98,46.79,9.61,15,Masculino,Talcahuano,46.126666666666665,Menor de 15
+128,86.21,75.0,41.44,8,Femenino,San Pedro de la Paz,67.55,Menor de 15
+129,1.69,4.63,37.9,14,Femenino,Coronel,14.74,Menor de 15
+130,51.56,25.99,26.72,7,Femenino,Concepción,34.75666666666667,Menor de 15
+131,42.32,71.62,72.62,9,Femenino,Chiguayante,62.18666666666667,Menor de 15
+132,22.99,89.63,50.09,11,Femenino,Coronel,54.23666666666666,Menor de 15
+133,12.87,51.66,9.02,7,Femenino,Coronel,24.516666666666666,Menor de 15
+134,34.42,53.68,22.8,13,Femenino,Concepción,36.96666666666666,Menor de 15
+135,94.35,11.61,68.64,13,Femenino,Hualpén,58.199999999999996,Menor de 15
+136,33.0,45.29,8.54,6,Masculino,Talcahuano,28.943333333333328,Menor de 15
+137,52.36,53.73,85.27,17,Masculino,San Pedro de la Paz,63.78666666666667,Mayor de 15
+138,70.6,25.0,50.02,8,Masculino,Hualpén,48.54,Menor de 15
+139,37.0,27.66,48.58,15,Masculino,Chiguayante,37.74666666666666,Menor de 15
+140,97.21,38.35,59.65,14,Femenino,Coronel,65.07000000000001,Menor de 15
+141,96.28,2.99,82.64,10,Masculino,Concepción,60.63666666666666,Menor de 15
+142,25.93,32.89,35.43,11,Femenino,Concepción,31.416666666666668,Menor de 15
+143,50.23,21.93,68.12,9,Masculino,Talcahuano,46.76,Menor de 15
+144,30.79,33.42,57.01,15,Masculino,Hualpén,40.406666666666666,Menor de 15
+145,29.2,12.86,27.44,7,Masculino,Talcahuano,23.166666666666668,Menor de 15
+146,4.65,89.16,87.98,16,Femenino,Coronel,60.59666666666667,Mayor de 15
+147,61.35,59.77,79.95,13,Masculino,Talcahuano,67.02333333333333,Menor de 15
+148,50.77,68.23,66.19,16,Femenino,San Pedro de la Paz,61.73,Mayor de 15
+149,6.1,79.13,85.21,11,Femenino,Concepción,56.81333333333333,Menor de 15
+150,28.59,50.35,86.86,10,Masculino,Concepción,55.26666666666667,Menor de 15
+151,90.92,9.61,71.13,14,Masculino,Chiguayante,57.22,Menor de 15
+152,24.72,54.17,83.86,6,Masculino,Chiguayante,54.25,Menor de 15
+153,15.34,59.1,70.05,10,Femenino,Coronel,48.163333333333334,Menor de 15
+154,49.46,74.8,68.33,11,Masculino,San Pedro de la Paz,64.19666666666666,Menor de 15
+155,98.58,43.73,62.24,10,Femenino,Hualpén,68.18333333333334,Menor de 15
+156,24.96,13.63,75.52,11,Femenino,Talcahuano,38.03666666666667,Menor de 15
+157,67.54,29.09,16.7,11,Masculino,Coronel,37.77666666666667,Menor de 15
+158,76.4,36.95,88.21,12,Masculino,Chiguayante,67.18666666666667,Menor de 15
+159,24.53,64.95,87.31,9,Femenino,Talcahuano,58.93000000000001,Menor de 15
+160,73.09,57.51,3.9,16,Femenino,Chiguayante,44.833333333333336,Mayor de 15
+161,37.41,36.25,82.76,13,Femenino,Talcahuano,52.14000000000001,Menor de 15
+162,63.6,98.67,13.76,12,Masculino,Hualpén,58.67666666666667,Menor de 15
+163,63.72,60.97,34.18,14,Femenino,Coronel,52.95666666666667,Menor de 15
+164,54.04,24.49,74.61,12,Masculino,Talcahuano,51.04666666666666,Menor de 15
+165,9.94,11.08,16.92,8,Femenino,San Pedro de la Paz,12.646666666666667,Menor de 15
+166,83.69,16.13,81.98,8,Femenino,Concepción,60.6,Menor de 15
+167,32.76,25.35,83.38,13,Masculino,San Pedro de la Paz,47.163333333333334,Menor de 15
+168,19.47,16.91,51.24,10,Femenino,San Pedro de la Paz,29.206666666666667,Menor de 15
+169,5.04,19.47,1.63,9,Masculino,Concepción,8.713333333333333,Menor de 15
+170,59.5,29.22,29.42,13,Masculino,San Pedro de la Paz,39.38,Menor de 15
+171,68.08,18.16,62.08,11,Femenino,Talcahuano,49.44,Menor de 15
+172,2.64,89.78,98.14,7,Masculino,Talcahuano,63.52,Menor de 15
+173,51.7,8.94,63.55,9,Masculino,Talcahuano,41.39666666666667,Menor de 15
+174,23.42,52.93,26.72,17,Femenino,Concepción,34.35666666666666,Mayor de 15
+175,64.87,41.63,63.77,16,Masculino,San Pedro de la Paz,56.75666666666667,Mayor de 15
+176,18.26,98.26,54.46,9,Masculino,Concepción,56.99333333333334,Menor de 15
+177,69.4,12.09,78.2,11,Masculino,Talcahuano,53.23,Menor de 15
+178,39.29,40.39,11.59,11,Femenino,San Pedro de la Paz,30.423333333333336,Menor de 15
+179,93.74,96.98,76.34,6,Masculino,San Pedro de la Paz,89.02,Menor de 15
+180,14.61,86.69,54.59,13,Femenino,Chiguayante,51.96333333333333,Menor de 15
+181,34.77,81.89,96.34,11,Femenino,Chiguayante,71.0,Menor de 15
+182,12.23,26.53,34.85,8,Masculino,Hualpén,24.536666666666672,Menor de 15
+183,92.54,17.92,63.63,14,Masculino,Coronel,58.03,Menor de 15
+184,87.86,67.2,93.27,7,Masculino,Chiguayante,82.77666666666666,Menor de 15
+185,26.54,93.01,11.15,16,Femenino,Concepción,43.56666666666667,Mayor de 15
+186,66.34,56.12,93.79,13,Masculino,Chiguayante,72.08333333333333,Menor de 15
+187,81.9,57.59,69.1,15,Masculino,Hualpén,69.53,Menor de 15
+188,55.96,28.72,7.72,8,Masculino,San Pedro de la Paz,30.8,Menor de 15
+189,53.44,77.18,30.8,17,Masculino,Hualpén,53.80666666666667,Mayor de 15
+190,24.94,19.52,71.11,10,Masculino,San Pedro de la Paz,38.52333333333333,Menor de 15
+191,10.22,33.04,7.67,11,Femenino,San Pedro de la Paz,16.976666666666667,Menor de 15
+192,89.82,43.12,58.63,15,Femenino,Coronel,63.85666666666666,Menor de 15
+193,90.14,51.25,35.24,11,Masculino,Chiguayante,58.876666666666665,Menor de 15
+194,63.68,25.0,62.47,9,Masculino,Concepción,50.38333333333333,Menor de 15
+195,34.56,12.37,5.53,8,Masculino,Concepción,17.486666666666668,Menor de 15
+196,35.57,61.45,87.28,9,Masculino,Talcahuano,61.43333333333334,Menor de 15
+197,72.87,29.57,97.38,6,Femenino,San Pedro de la Paz,66.60666666666667,Menor de 15
+198,89.81,58.54,96.92,9,Masculino,Concepción,81.75666666666666,Menor de 15
+199,88.82,16.28,75.22,6,Femenino,Coronel,60.10666666666666,Menor de 15
+200,78.21,48.63,13.88,17,Femenino,San Pedro de la Paz,46.906666666666666,Mayor de 15
+201,64.56,53.73,76.07,6,Masculino,Coronel,64.78666666666666,Menor de 15
+202,9.33,6.13,3.43,15,Femenino,Concepción,6.296666666666667,Menor de 15
+203,17.0,34.32,3.19,11,Femenino,Concepción,18.169999999999998,Menor de 15
+204,89.96,14.31,33.04,10,Femenino,Talcahuano,45.77,Menor de 15
+205,61.04,7.27,49.38,16,Femenino,Concepción,39.23,Mayor de 15
+206,1.91,99.01,77.27,9,Masculino,San Pedro de la Paz,59.39666666666667,Menor de 15
+207,11.05,32.91,68.65,16,Masculino,San Pedro de la Paz,37.53666666666667,Mayor de 15
+208,66.69,81.18,45.14,8,Femenino,San Pedro de la Paz,64.33666666666666,Menor de 15
+209,1.5,26.21,28.09,6,Masculino,Talcahuano,18.599999999999998,Menor de 15
+210,16.92,68.47,99.72,11,Masculino,Talcahuano,61.70333333333334,Menor de 15
+211,55.32,76.26,43.19,7,Masculino,Concepción,58.25666666666667,Menor de 15
+212,69.5,59.97,45.69,13,Masculino,Hualpén,58.38666666666666,Menor de 15
+213,65.54,47.69,17.2,15,Masculino,Hualpén,43.47666666666667,Menor de 15
+214,23.2,41.77,79.69,10,Femenino,Talcahuano,48.22,Menor de 15
+215,71.51,35.54,69.67,12,Masculino,Concepción,58.90666666666667,Menor de 15
+216,24.49,93.02,22.86,15,Masculino,Hualpén,46.79,Menor de 15
+217,33.21,83.23,9.16,17,Masculino,Concepción,41.86666666666667,Mayor de 15
+218,74.9,96.54,68.37,7,Masculino,Concepción,79.93666666666667,Menor de 15
+219,65.31,13.31,65.8,13,Femenino,Concepción,48.14000000000001,Menor de 15
+220,85.07,73.36,28.05,7,Femenino,Chiguayante,62.160000000000004,Menor de 15
+221,66.1,93.9,95.14,9,Femenino,San Pedro de la Paz,85.04666666666667,Menor de 15
+222,57.26,18.94,15.95,6,Femenino,Concepción,30.71666666666667,Menor de 15
+223,10.27,7.58,43.8,10,Masculino,Chiguayante,20.55,Menor de 15
+224,37.4,74.37,94.42,14,Femenino,Talcahuano,68.73,Menor de 15
+225,27.26,57.87,42.55,6,Masculino,Hualpén,42.559999999999995,Menor de 15
+226,25.15,84.34,64.21,14,Masculino,San Pedro de la Paz,57.9,Menor de 15
+227,97.33,14.84,40.36,16,Masculino,Hualpén,50.843333333333334,Mayor de 15
+228,39.92,79.73,28.15,13,Masculino,San Pedro de la Paz,49.26666666666667,Menor de 15
+229,89.31,20.96,98.41,11,Masculino,Hualpén,69.56,Menor de 15
+230,63.48,17.2,41.52,12,Femenino,San Pedro de la Paz,40.73333333333333,Menor de 15
+231,79.69,17.26,89.52,8,Femenino,Hualpén,62.156666666666666,Menor de 15
+232,50.76,81.64,23.77,6,Femenino,Hualpén,52.05666666666667,Menor de 15
+233,58.11,66.85,22.1,10,Femenino,Hualpén,49.02,Menor de 15
+234,49.76,52.78,4.08,17,Masculino,Hualpén,35.54,Mayor de 15
+235,20.33,36.52,65.52,17,Femenino,Talcahuano,40.79,Mayor de 15
+236,72.52,87.84,37.48,7,Masculino,Concepción,65.94666666666667,Menor de 15
+237,28.8,39.85,86.57,10,Femenino,Coronel,51.74,Menor de 15
+238,3.41,81.84,47.85,13,Masculino,Chiguayante,44.36666666666667,Menor de 15
+239,64.9,44.47,96.85,16,Masculino,Coronel,68.74,Mayor de 15
+240,18.53,38.32,19.37,14,Femenino,Coronel,25.406666666666666,Menor de 15
+241,94.11,46.81,86.99,7,Masculino,San Pedro de la Paz,75.97000000000001,Menor de 15
+242,95.44,30.84,77.88,17,Masculino,Concepción,68.05333333333333,Mayor de 15
+243,91.57,75.01,77.32,8,Femenino,San Pedro de la Paz,81.3,Menor de 15
+244,37.65,50.77,84.63,8,Masculino,Concepción,57.68333333333334,Menor de 15
+245,2.53,23.99,76.34,6,Femenino,Concepción,34.28666666666667,Menor de 15
+246,92.9,90.06,63.0,13,Femenino,Hualpén,81.98666666666666,Menor de 15
+247,43.39,39.01,13.99,11,Femenino,Talcahuano,32.13,Menor de 15
+248,96.7,54.81,4.22,17,Masculino,Hualpén,51.91,Mayor de 15
+249,96.4,90.74,92.16,13,Masculino,Talcahuano,93.09999999999998,Menor de 15
+250,85.45,62.8,62.05,16,Masculino,San Pedro de la Paz,70.10000000000001,Mayor de 15
+251,30.15,12.57,79.86,14,Femenino,Talcahuano,40.86,Menor de 15
+252,39.12,94.04,48.67,10,Masculino,San Pedro de la Paz,60.60999999999999,Menor de 15
+253,85.26,63.14,12.61,17,Femenino,Coronel,53.669999999999995,Mayor de 15
+254,32.38,34.16,13.39,8,Femenino,Coronel,26.64333333333333,Menor de 15
+255,17.78,14.79,68.87,10,Masculino,Talcahuano,33.81333333333333,Menor de 15
+256,56.12,79.61,43.6,10,Femenino,Talcahuano,59.776666666666664,Menor de 15
+257,93.68,62.39,20.85,10,Masculino,San Pedro de la Paz,58.97333333333333,Menor de 15
+258,69.91,53.81,49.67,8,Masculino,Hualpén,57.79666666666666,Menor de 15
+259,57.44,89.5,7.36,16,Masculino,San Pedro de la Paz,51.43333333333334,Mayor de 15
+260,10.62,79.07,58.62,15,Masculino,Hualpén,49.43666666666667,Menor de 15
+261,61.89,16.02,27.63,9,Masculino,Coronel,35.18,Menor de 15
+262,99.02,31.86,79.96,14,Femenino,Concepción,70.27999999999999,Menor de 15
+263,14.87,25.6,31.73,15,Femenino,Talcahuano,24.066666666666666,Menor de 15
+264,52.31,74.65,46.07,14,Femenino,Hualpén,57.67666666666667,Menor de 15
+265,87.86,4.32,2.15,7,Masculino,San Pedro de la Paz,31.44333333333334,Menor de 15
+266,74.34,57.42,8.17,13,Masculino,Coronel,46.643333333333324,Menor de 15
+267,70.0,76.48,39.86,13,Masculino,Hualpén,62.113333333333344,Menor de 15
+268,70.55,87.8,48.51,12,Femenino,San Pedro de la Paz,68.95333333333333,Menor de 15
+269,36.59,34.87,60.4,13,Masculino,Talcahuano,43.95333333333334,Menor de 15
+270,30.07,82.3,29.87,8,Femenino,Talcahuano,47.413333333333334,Menor de 15
+271,81.13,11.95,69.8,11,Femenino,Chiguayante,54.29333333333333,Menor de 15
+272,81.2,84.8,86.15,6,Masculino,Concepción,84.05,Menor de 15
+273,86.84,13.62,78.21,12,Masculino,Chiguayante,59.55666666666667,Menor de 15
+274,91.41,40.33,4.92,6,Femenino,Coronel,45.553333333333335,Menor de 15
+275,51.62,79.93,48.57,14,Masculino,Hualpén,60.04,Menor de 15
+276,50.65,15.84,11.39,6,Femenino,Coronel,25.959999999999997,Menor de 15
+277,80.03,23.7,24.96,6,Masculino,San Pedro de la Paz,42.89666666666667,Menor de 15
+278,65.35,72.5,98.68,12,Masculino,Talcahuano,78.84333333333333,Menor de 15
+279,70.49,72.28,15.11,7,Femenino,Chiguayante,52.626666666666665,Menor de 15
+280,79.78,64.47,50.39,10,Masculino,Chiguayante,64.88,Menor de 15
+281,89.11,69.7,62.2,13,Femenino,Chiguayante,73.67,Menor de 15
+282,34.46,54.73,70.54,13,Masculino,Coronel,53.24333333333334,Menor de 15
+283,38.18,25.93,56.41,8,Femenino,Talcahuano,40.17333333333333,Menor de 15
+284,10.3,35.22,1.97,12,Femenino,Hualpén,15.829999999999998,Menor de 15
+285,58.25,18.98,33.32,8,Masculino,San Pedro de la Paz,36.85,Menor de 15
+286,4.56,90.94,52.25,11,Femenino,Hualpén,49.25,Menor de 15
+287,47.09,58.76,9.7,11,Masculino,Coronel,38.516666666666666,Menor de 15
+288,54.72,40.68,35.71,8,Masculino,San Pedro de la Paz,43.70333333333334,Menor de 15
+289,29.37,46.74,4.29,12,Masculino,Chiguayante,26.8,Menor de 15
+290,59.49,94.78,8.78,8,Femenino,Concepción,54.35,Menor de 15
+291,4.02,16.18,40.3,13,Femenino,Coronel,20.166666666666668,Menor de 15
+292,4.7,59.04,14.14,15,Masculino,Coronel,25.959999999999997,Menor de 15
+293,82.44,51.08,57.19,9,Masculino,Talcahuano,63.56999999999999,Menor de 15
+294,36.66,61.53,69.26,6,Femenino,Hualpén,55.81666666666666,Menor de 15
+295,13.58,2.79,80.26,9,Masculino,Coronel,32.21,Menor de 15
+296,52.7,87.34,20.81,12,Masculino,Coronel,53.616666666666674,Menor de 15
+297,77.23,93.28,17.58,16,Femenino,Chiguayante,62.69666666666666,Mayor de 15
+298,22.37,56.95,11.35,9,Masculino,Chiguayante,30.223333333333333,Menor de 15
+299,62.67,69.97,64.01,11,Femenino,San Pedro de la Paz,65.55,Menor de 15
+300,9.45,92.33,70.94,14,Masculino,Concepción,57.57333333333333,Menor de 15
+301,6.12,71.02,4.13,6,Femenino,Talcahuano,27.09,Menor de 15
+302,53.6,16.1,93.69,10,Masculino,Concepción,54.46333333333333,Menor de 15
+303,54.52,58.05,6.15,16,Masculino,San Pedro de la Paz,39.57333333333333,Mayor de 15
+304,64.11,61.06,54.59,12,Femenino,Chiguayante,59.919999999999995,Menor de 15
+305,72.88,42.99,71.2,6,Masculino,Hualpén,62.35666666666666,Menor de 15
+306,97.61,73.91,87.23,9,Femenino,Chiguayante,86.25,Menor de 15
+307,52.11,93.5,71.69,11,Masculino,Talcahuano,72.43333333333334,Menor de 15
+308,32.97,92.63,80.37,7,Femenino,Chiguayante,68.65666666666667,Menor de 15
+309,79.72,45.63,34.61,15,Femenino,Talcahuano,53.31999999999999,Menor de 15
+310,27.81,12.21,81.67,10,Femenino,Talcahuano,40.56333333333333,Menor de 15
+311,44.46,98.5,8.93,16,Femenino,Talcahuano,50.63,Mayor de 15
+312,8.77,84.05,89.59,15,Masculino,San Pedro de la Paz,60.803333333333335,Menor de 15
+313,3.51,13.34,55.21,6,Masculino,Talcahuano,24.02,Menor de 15
+314,96.3,92.16,81.91,11,Femenino,Talcahuano,90.12333333333333,Menor de 15
+315,83.76,87.12,45.78,11,Femenino,Hualpén,72.22,Menor de 15
+316,69.9,52.36,64.71,9,Femenino,Concepción,62.32333333333333,Menor de 15
+317,41.49,59.54,53.11,13,Masculino,Coronel,51.379999999999995,Menor de 15
+318,18.16,40.5,73.43,9,Masculino,Concepción,44.03,Menor de 15
+319,16.49,6.42,9.08,13,Masculino,Talcahuano,10.663333333333332,Menor de 15
+320,25.77,34.18,6.97,13,Masculino,Hualpén,22.30666666666667,Menor de 15
+321,55.37,80.48,25.46,10,Femenino,Chiguayante,53.77,Menor de 15
+322,71.74,1.46,16.79,9,Femenino,Hualpén,29.99666666666666,Menor de 15
+323,66.36,34.02,87.31,17,Femenino,Talcahuano,62.56333333333333,Mayor de 15
+324,28.71,40.42,22.7,7,Masculino,Hualpén,30.61,Menor de 15
+325,95.53,54.2,97.61,16,Masculino,Hualpén,82.44666666666667,Mayor de 15
+326,74.05,92.07,34.35,8,Masculino,Talcahuano,66.82333333333334,Menor de 15
+327,55.88,35.29,19.03,8,Femenino,San Pedro de la Paz,36.733333333333334,Menor de 15
+328,61.56,35.35,79.18,9,Femenino,Hualpén,58.696666666666665,Menor de 15
+329,42.54,74.01,66.21,9,Masculino,Coronel,60.919999999999995,Menor de 15
+330,25.53,45.77,50.32,15,Femenino,Coronel,40.54,Menor de 15
+331,36.24,23.24,55.98,16,Masculino,Hualpén,38.48666666666667,Mayor de 15
+332,76.03,45.79,72.2,16,Masculino,San Pedro de la Paz,64.67333333333333,Mayor de 15
+333,2.42,14.94,23.62,10,Femenino,Chiguayante,13.660000000000002,Menor de 15
+334,12.49,18.46,99.64,9,Masculino,Talcahuano,43.53,Menor de 15
+335,5.55,50.34,97.5,16,Femenino,Coronel,51.129999999999995,Mayor de 15
+336,5.03,42.47,65.38,15,Masculino,Chiguayante,37.626666666666665,Menor de 15
+337,85.69,91.57,20.75,13,Femenino,Hualpén,66.00333333333333,Menor de 15
+338,70.66,36.88,68.34,11,Femenino,Chiguayante,58.626666666666665,Menor de 15
+339,47.94,58.48,8.15,11,Femenino,Concepción,38.19,Menor de 15
+340,10.69,63.59,4.03,13,Masculino,Coronel,26.103333333333335,Menor de 15
+341,49.67,2.3,26.51,12,Masculino,Hualpén,26.16,Menor de 15
+342,47.87,66.69,46.8,15,Femenino,Talcahuano,53.78666666666667,Menor de 15
+343,18.15,18.63,86.96,16,Femenino,San Pedro de la Paz,41.24666666666666,Mayor de 15
+344,43.95,96.15,72.99,17,Masculino,Hualpén,71.03000000000002,Mayor de 15
+345,40.45,15.72,74.53,15,Masculino,Talcahuano,43.56666666666666,Menor de 15
+346,61.97,42.05,43.12,13,Masculino,San Pedro de la Paz,49.04666666666666,Menor de 15
+347,63.87,9.45,35.25,7,Femenino,San Pedro de la Paz,36.19,Menor de 15
+348,5.49,99.69,37.73,14,Masculino,Hualpén,47.63666666666666,Menor de 15
+349,38.09,50.72,98.78,6,Masculino,Chiguayante,62.53,Menor de 15
+350,62.96,59.94,4.97,13,Femenino,Chiguayante,42.623333333333335,Menor de 15
+351,50.81,7.64,86.84,17,Masculino,San Pedro de la Paz,48.43000000000001,Mayor de 15
+352,85.79,75.25,58.29,16,Masculino,Chiguayante,73.11,Mayor de 15
+353,66.21,21.78,44.42,17,Masculino,Concepción,44.13666666666666,Mayor de 15
+354,17.13,89.91,72.8,17,Femenino,San Pedro de la Paz,59.94666666666666,Mayor de 15
+355,7.99,21.31,49.18,9,Femenino,San Pedro de la Paz,26.159999999999997,Menor de 15
+356,64.6,19.88,87.47,9,Femenino,Talcahuano,57.31666666666666,Menor de 15
+357,3.62,4.62,90.17,10,Femenino,Chiguayante,32.803333333333335,Menor de 15
+358,58.99,47.73,42.75,13,Femenino,San Pedro de la Paz,49.82333333333333,Menor de 15
+359,94.08,56.92,28.41,10,Femenino,Concepción,59.803333333333335,Menor de 15
+360,57.97,7.51,59.64,13,Femenino,Talcahuano,41.70666666666667,Menor de 15
+361,39.43,77.78,91.32,15,Masculino,Hualpén,69.51,Menor de 15
+362,64.69,45.88,21.86,6,Masculino,San Pedro de la Paz,44.14333333333334,Menor de 15
+363,46.37,52.91,62.67,17,Femenino,Concepción,53.98333333333333,Mayor de 15
+364,55.02,44.64,63.52,15,Masculino,Coronel,54.39333333333334,Menor de 15
+365,94.21,40.68,73.58,14,Masculino,Concepción,69.49,Menor de 15
+366,39.22,56.4,14.03,11,Femenino,Concepción,36.550000000000004,Menor de 15
+367,96.16,16.37,71.87,8,Masculino,Talcahuano,61.46666666666667,Menor de 15
+368,90.63,19.01,90.99,13,Masculino,Hualpén,66.87666666666667,Menor de 15
+369,20.38,86.32,18.79,14,Masculino,Coronel,41.82999999999999,Menor de 15
+370,7.87,94.67,24.52,11,Masculino,Chiguayante,42.35333333333333,Menor de 15
+371,10.98,37.96,97.17,16,Masculino,Chiguayante,48.70333333333334,Mayor de 15
+372,2.8,27.8,18.92,12,Femenino,Concepción,16.506666666666668,Menor de 15
+373,10.35,64.76,85.58,6,Femenino,Talcahuano,53.56333333333333,Menor de 15
+374,68.62,41.46,49.74,10,Femenino,Talcahuano,53.27333333333334,Menor de 15
+375,8.05,3.51,25.48,10,Masculino,Chiguayante,12.346666666666666,Menor de 15
+376,32.58,16.46,87.2,15,Femenino,Coronel,45.413333333333334,Menor de 15
+377,84.64,71.88,45.09,9,Masculino,Hualpén,67.20333333333333,Menor de 15
+378,3.3,66.23,51.97,11,Masculino,Coronel,40.5,Menor de 15
+379,81.63,3.68,36.56,12,Masculino,San Pedro de la Paz,40.623333333333335,Menor de 15
+380,28.9,22.98,59.7,14,Masculino,San Pedro de la Paz,37.193333333333335,Menor de 15
+381,12.7,23.88,17.19,6,Femenino,Hualpén,17.923333333333332,Menor de 15
+382,69.98,67.52,39.72,11,Femenino,Chiguayante,59.07333333333333,Menor de 15
+383,63.27,2.95,96.97,12,Masculino,Hualpén,54.39666666666667,Menor de 15
+384,87.87,11.31,26.56,8,Femenino,Talcahuano,41.913333333333334,Menor de 15
+385,73.77,80.19,66.02,13,Masculino,San Pedro de la Paz,73.32666666666665,Menor de 15
+386,80.54,18.68,33.19,10,Femenino,Concepción,44.13666666666666,Menor de 15
+387,28.92,65.62,77.57,14,Femenino,Concepción,57.370000000000005,Menor de 15
+388,18.57,24.58,13.96,10,Masculino,Chiguayante,19.036666666666665,Menor de 15
+389,75.31,10.84,97.01,14,Femenino,Talcahuano,61.05333333333334,Menor de 15
+390,80.88,25.07,45.93,15,Masculino,Coronel,50.626666666666665,Menor de 15
+391,99.06,72.5,24.37,9,Femenino,Talcahuano,65.31,Menor de 15
+392,41.85,85.71,8.28,14,Masculino,Concepción,45.28,Menor de 15
+393,37.83,83.19,17.81,10,Masculino,Concepción,46.276666666666664,Menor de 15
+394,77.86,40.32,52.46,15,Femenino,San Pedro de la Paz,56.88,Menor de 15
+395,34.74,67.14,34.36,14,Femenino,Talcahuano,45.413333333333334,Menor de 15
+396,93.14,21.29,83.06,8,Masculino,Talcahuano,65.83,Menor de 15
+397,85.98,30.02,43.66,9,Femenino,Concepción,53.22,Menor de 15
+398,43.47,89.74,25.62,14,Femenino,Coronel,52.94333333333333,Menor de 15
+399,75.34,2.29,62.1,15,Masculino,Chiguayante,46.576666666666675,Menor de 15
+400,75.7,9.47,70.97,16,Masculino,Chiguayante,52.04666666666666,Mayor de 15
+401,11.21,21.58,17.54,11,Femenino,Talcahuano,16.776666666666667,Menor de 15
+402,90.35,3.63,17.59,7,Masculino,Chiguayante,37.19,Menor de 15
+403,51.02,18.96,4.63,12,Masculino,Concepción,24.87,Menor de 15
+404,82.82,58.72,73.9,7,Masculino,Concepción,71.81333333333333,Menor de 15
+405,32.68,42.72,66.72,16,Femenino,Talcahuano,47.373333333333335,Mayor de 15
+406,89.66,89.37,47.99,7,Femenino,Talcahuano,75.67333333333333,Menor de 15
+407,39.53,81.93,84.57,16,Masculino,San Pedro de la Paz,68.67666666666666,Mayor de 15
+408,2.07,34.84,80.76,6,Femenino,Talcahuano,39.223333333333336,Menor de 15
+409,90.63,26.68,58.95,16,Masculino,Coronel,58.75333333333333,Mayor de 15
+410,10.04,38.59,86.96,16,Femenino,Chiguayante,45.196666666666665,Mayor de 15
+411,32.61,59.44,21.38,17,Masculino,Talcahuano,37.809999999999995,Mayor de 15
+412,95.06,27.54,12.08,16,Masculino,Hualpén,44.89333333333334,Mayor de 15
+413,95.11,62.79,27.71,8,Femenino,San Pedro de la Paz,61.870000000000005,Menor de 15
+414,57.77,41.53,6.65,11,Masculino,Hualpén,35.31666666666667,Menor de 15
+415,63.55,55.65,53.59,13,Femenino,Concepción,57.596666666666664,Menor de 15
+416,45.4,44.18,93.72,14,Femenino,Chiguayante,61.1,Menor de 15
+417,30.03,30.15,4.9,12,Masculino,Talcahuano,21.69333333333333,Menor de 15
+418,33.54,94.9,13.09,9,Masculino,Hualpén,47.17666666666667,Menor de 15
+419,67.58,76.6,45.77,11,Femenino,Chiguayante,63.31666666666667,Menor de 15
+420,75.49,14.87,93.45,10,Masculino,Concepción,61.27,Menor de 15
+421,79.37,86.98,32.3,13,Masculino,Coronel,66.21666666666668,Menor de 15
+422,79.17,49.26,51.22,6,Masculino,San Pedro de la Paz,59.88333333333333,Menor de 15
+423,10.03,89.56,5.12,6,Masculino,Chiguayante,34.903333333333336,Menor de 15
+424,49.95,80.19,15.69,16,Masculino,Chiguayante,48.60999999999999,Mayor de 15
+425,6.7,43.1,98.68,11,Femenino,Coronel,49.49333333333334,Menor de 15
+426,55.4,3.22,96.55,15,Femenino,Chiguayante,51.72333333333333,Menor de 15
+427,44.71,27.6,1.49,17,Masculino,Concepción,24.599999999999998,Mayor de 15
+428,88.88,54.62,95.23,7,Masculino,Concepción,79.57666666666667,Menor de 15
+429,35.74,63.71,64.27,10,Masculino,Coronel,54.57333333333333,Menor de 15
+430,12.59,26.53,86.92,6,Femenino,San Pedro de la Paz,42.013333333333335,Menor de 15
+431,15.16,14.8,46.02,12,Masculino,Talcahuano,25.326666666666668,Menor de 15
+432,76.39,83.66,52.04,6,Femenino,Hualpén,70.69666666666667,Menor de 15
+433,62.2,98.46,49.4,9,Femenino,Talcahuano,70.02,Menor de 15
+434,11.01,53.04,67.02,14,Femenino,Chiguayante,43.69,Menor de 15
+435,9.33,18.0,14.83,6,Masculino,Hualpén,14.053333333333333,Menor de 15
+436,70.4,27.96,3.97,9,Femenino,Coronel,34.11000000000001,Menor de 15
+437,8.2,2.82,31.49,11,Masculino,Coronel,14.17,Menor de 15
+438,82.36,91.52,70.76,11,Femenino,San Pedro de la Paz,81.54666666666667,Menor de 15
+439,70.92,12.66,20.98,17,Masculino,Hualpén,34.85333333333333,Mayor de 15
+440,9.05,58.08,67.67,13,Femenino,Concepción,44.93333333333334,Menor de 15
+441,9.4,28.13,97.02,6,Masculino,Hualpén,44.85,Menor de 15
+442,98.68,55.86,10.3,12,Femenino,Chiguayante,54.94666666666668,Menor de 15
+443,38.05,65.49,67.59,6,Masculino,Concepción,57.04333333333333,Menor de 15
+444,37.69,83.14,44.93,12,Masculino,Coronel,55.25333333333333,Menor de 15
+445,81.47,21.44,86.95,8,Masculino,Hualpén,63.28666666666667,Menor de 15
+446,94.78,2.09,18.54,16,Masculino,Talcahuano,38.47,Mayor de 15
+447,98.61,14.55,69.57,13,Femenino,San Pedro de la Paz,60.91,Menor de 15
+448,75.58,90.1,83.97,8,Femenino,Talcahuano,83.21666666666667,Menor de 15
+449,38.25,87.52,94.52,6,Masculino,San Pedro de la Paz,73.42999999999999,Menor de 15
+450,9.27,60.14,68.64,13,Femenino,Chiguayante,46.01666666666667,Menor de 15
+451,77.94,60.45,50.22,8,Masculino,Talcahuano,62.87,Menor de 15
+452,56.28,66.84,62.17,7,Masculino,Hualpén,61.76333333333334,Menor de 15
+453,43.0,18.36,87.02,6,Femenino,Hualpén,49.46,Menor de 15
+454,90.73,91.53,57.49,8,Masculino,Talcahuano,79.91666666666667,Menor de 15
+455,12.01,42.46,4.01,7,Masculino,Hualpén,19.493333333333332,Menor de 15
+456,49.77,38.93,93.16,7,Femenino,Chiguayante,60.620000000000005,Menor de 15
+457,2.12,52.37,69.26,11,Masculino,Concepción,41.25,Menor de 15
+458,47.4,5.65,67.97,17,Masculino,Chiguayante,40.339999999999996,Mayor de 15
+459,6.57,17.46,22.35,6,Masculino,San Pedro de la Paz,15.46,Menor de 15
+460,12.76,74.07,66.23,7,Masculino,Chiguayante,51.02,Menor de 15
+461,12.64,9.2,39.99,11,Femenino,San Pedro de la Paz,20.61,Menor de 15
+462,65.27,60.71,65.47,8,Femenino,Hualpén,63.81666666666666,Menor de 15
+463,74.86,25.29,11.55,9,Femenino,Concepción,37.233333333333334,Menor de 15
+464,58.75,39.54,66.13,6,Masculino,Hualpén,54.806666666666665,Menor de 15
+465,96.26,29.58,99.94,13,Masculino,Coronel,75.26,Menor de 15
+466,38.11,36.21,5.77,12,Femenino,Hualpén,26.696666666666662,Menor de 15
+467,29.29,72.19,97.74,12,Masculino,San Pedro de la Paz,66.40666666666665,Menor de 15
+468,86.99,30.42,41.28,8,Masculino,Hualpén,52.89666666666667,Menor de 15
+469,23.14,57.07,87.2,15,Masculino,Hualpén,55.80333333333334,Menor de 15
+470,96.36,48.13,78.46,15,Masculino,Concepción,74.31666666666666,Menor de 15
+471,2.2,66.7,57.13,8,Femenino,Hualpén,42.01,Menor de 15
+472,97.02,93.75,74.11,7,Femenino,Concepción,88.29333333333334,Menor de 15
+473,5.27,73.52,87.97,17,Femenino,Talcahuano,55.586666666666666,Mayor de 15
+474,89.22,22.28,41.01,6,Masculino,Coronel,50.836666666666666,Menor de 15
+475,53.24,4.09,33.38,12,Femenino,Concepción,30.236666666666668,Menor de 15
+476,99.3,26.96,67.09,12,Femenino,San Pedro de la Paz,64.45,Menor de 15
+477,8.31,59.91,80.98,17,Masculino,Talcahuano,49.73333333333333,Mayor de 15
+478,55.83,6.09,76.47,7,Masculino,Concepción,46.129999999999995,Menor de 15
+479,96.96,50.14,79.98,12,Femenino,Concepción,75.69333333333333,Menor de 15
+480,52.79,60.09,44.12,13,Femenino,Coronel,52.333333333333336,Menor de 15
+481,63.31,34.09,81.97,6,Femenino,San Pedro de la Paz,59.79,Menor de 15
+482,69.88,77.32,12.9,14,Femenino,Chiguayante,53.36666666666667,Menor de 15
+483,46.0,11.55,54.9,12,Masculino,Chiguayante,37.48333333333333,Menor de 15
+484,63.13,8.44,1.57,8,Femenino,Concepción,24.38,Menor de 15
+485,58.85,73.09,33.13,13,Femenino,Hualpén,55.02333333333333,Menor de 15
+486,90.21,50.05,37.28,12,Masculino,San Pedro de la Paz,59.18,Menor de 15
+487,5.5,69.15,40.22,16,Femenino,Talcahuano,38.29,Mayor de 15
+488,28.82,44.05,69.85,13,Masculino,Hualpén,47.57333333333333,Menor de 15
+489,95.09,25.39,39.47,11,Masculino,Hualpén,53.31666666666666,Menor de 15
+490,89.14,82.09,45.42,14,Masculino,San Pedro de la Paz,72.21666666666668,Menor de 15
+491,46.11,80.14,24.52,10,Femenino,Concepción,50.25666666666667,Menor de 15
+492,62.39,69.77,37.95,8,Femenino,Concepción,56.70333333333334,Menor de 15
+493,28.46,27.94,23.5,8,Masculino,Concepción,26.633333333333336,Menor de 15
+494,19.62,59.43,8.25,6,Femenino,Concepción,29.099999999999998,Menor de 15
+495,46.91,36.74,60.74,17,Femenino,Chiguayante,48.13,Mayor de 15
+496,35.98,10.07,67.15,13,Masculino,Concepción,37.733333333333334,Menor de 15
+497,58.78,91.81,62.33,7,Masculino,Chiguayante,70.97333333333334,Menor de 15
+498,8.7,14.55,46.89,8,Femenino,Chiguayante,23.38,Menor de 15
+499,97.47,95.07,38.6,13,Masculino,Concepción,77.04666666666667,Menor de 15
+500,98.63,45.15,86.47,13,Femenino,Coronel,76.75,Menor de 15
